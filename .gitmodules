@@ -1,0 +1,12 @@
+[submodule "TacoPaco_Movil"]
+	path = TacoPaco_Movil
+	url = https://github.com/santimartinezzgb/TacoPaco_Movil
+[submodule "TacoPaco_Escritorio"]
+	path = TacoPaco_Escritorio
+	url = https://github.com/santimartinezzgb/TacoPaco_Escritorio
+[submodule "API_tacopaco"]
+	path = API_tacopaco
+	url = https://github.com/santimartinezzgb/API_tacopaco
+[submodule "TacoPaco_Documentacion"]
+	path = TacoPaco_Documentacion
+	url = https://github.com/santimartinezzgb/TacoPaco_Documentacion
